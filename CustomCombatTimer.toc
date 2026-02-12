@@ -1,0 +1,13 @@
+## Interface: 120001
+## Title: Custom Combat Timer
+## Notes: Customizable combat timer with /fstack attachment, minimap + addon compartment.
+## Author: You
+## Version: 1.1.0
+## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
+
+## SavedVariables: CustomCombatTimerDB
+## SavedVariablesPerCharacter: CustomCombatTimerDB_PC
+
+Core.lua
+MinimapButton.lua
+Options.lua
